@@ -183,6 +183,10 @@ If you have any suggestions (missing papers, new papers, key researchers or typo
   [![ACL Findings](https://img.shields.io/badge/ACL%20Findings-2026-brightgreen)](https://arxiv.org/abs/2605.15574)
   [![Star](https://img.shields.io/github/stars/AIDASLab/MI-CXR.svg?style=social&label=Star)](https://github.com/AIDASLab/MI-CXR)
 
++ **RadAIBench** [RadAIBench: Independent Multi-Modality Radiology AI Benchmark (incl. 3-Arm Longitudinal Chest CT Priors & 140-Scan Full CT/Brain MRI Clinical Report Error Audits)](https://radaibench.org/) (Dec 29, 2026)
+  [![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25686715-blue.svg)](https://doi.org/10.5281/zenodo.25686715)
+  [![Star](https://img.shields.io/github/stars/markbekhit/radaibench-results.svg?style=social&label=Star)](https://github.com/markbekhit/radaibench-results)
+
 
 ## 📝 Citation
 
